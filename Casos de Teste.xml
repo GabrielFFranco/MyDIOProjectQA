@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project>
+    <projectId>10001</projectId>
+    <projectKey>SWAG</projectKey>
+    <exportDate>2025-08-16 17:58:23 UTC</exportDate>
+    <folders/>
+    <testCases>
+        <testCase id="255206819" key="SWAG-T1" paramType="TEST_DATA">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gabriel Ferreira Franco</createdBy>
+            <createdOn>2025-08-16 16:56:13 UTC</createdOn>
+            <customFields/>
+            <issues>
+                <issue>
+                    <key>SWAG-3</key>
+                    <summary><![CDATA[Como usuário, quero ter uma tela de login que mostre usuários padrão para me logar e poder recuperar uma senha]]></summary>
+                </issue>
+            </issues>
+            <labels/>
+            <name><![CDATA[Usuario quer recuperar a senha]]></name>
+            <owner>70121:f47d1324-2af9-4e79-b918-defbaf557c82</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[Acessar URL]]></description>
+                        <expectedResult><![CDATA[Usu&aacute;rio ter uma nova senha]]></expectedResult>
+                    </step>
+                    <step index="1">
+                        <customFields/>
+                        <description><![CDATA[Usuario Logar]]></description>
+                        <expectedResult><![CDATA[Usuario conseguir fazer suas compras]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="255206903" key="SWAG-T2">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gabriel Ferreira Franco</createdBy>
+            <createdOn>2025-08-16 17:08:25 UTC</createdOn>
+            <customFields/>
+            <issues>
+                <issue>
+                    <key>SWAG-4</key>
+                    <summary><![CDATA[Como usuário, quero poder adicionar mais de um item por vez no carrinho de compras]]></summary>
+                </issue>
+            </issues>
+            <labels/>
+            <name><![CDATA[Usuario quer adicionar mais de um item no carrinho por vez]]></name>
+            <owner>70121:f47d1324-2af9-4e79-b918-defbaf557c82</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="bdd">
+                <details><![CDATA[Given o usuario quer adicionar mais de um item no carrinho
+When ele estiver na tela de shopping
+Then o usuario pode escolher uma quantidade antes de adicionar o item ao carrinho]]></details>
+            </testScript>
+        </testCase>
+        <testCase id="255206948" key="SWAG-T3">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gabriel Ferreira Franco</createdBy>
+            <createdOn>2025-08-16 17:17:36 UTC</createdOn>
+            <customFields/>
+            <issues>
+                <issue>
+                    <key>SWAG-3</key>
+                    <summary><![CDATA[Como usuário, quero ter uma tela de login que mostre usuários padrão para me logar e poder recuperar uma senha]]></summary>
+                </issue>
+            </issues>
+            <labels/>
+            <name><![CDATA[O usuario quer entrar automaticamente na tela de compras após recuperar a senha]]></name>
+            <owner>70121:f47d1324-2af9-4e79-b918-defbaf557c82</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[O usu&aacute;rio recuperou a senha]]></description>
+                        <expectedResult><![CDATA[O usu&aacute;rio acessou o site ap&oacute;s definir a nova senha automaticamente]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="255206953" key="SWAG-T4">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gabriel Ferreira Franco</createdBy>
+            <createdOn>2025-08-16 17:19:32 UTC</createdOn>
+            <customFields/>
+            <issues>
+                <issue>
+                    <key>SWAG-4</key>
+                    <summary><![CDATA[Como usuário, quero poder adicionar mais de um item por vez no carrinho de compras]]></summary>
+                </issue>
+            </issues>
+            <labels/>
+            <name><![CDATA[O usuário não pode adicionar mais itens do que há em estoque]]></name>
+            <owner>70121:f47d1324-2af9-4e79-b918-defbaf557c82</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="bdd">
+                <details><![CDATA[Given que o usuário escolha uma quantidade de produtos
+When não há essa quantidade disponivel
+Then o sistema deve definir uma quantidade maxima para ele comprar]]></details>
+            </testScript>
+        </testCase>
+    </testCases>
+</project>
